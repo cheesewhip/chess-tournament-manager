@@ -1,0 +1,38 @@
+.venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+.coverage
+coverage.xml
+htmlcov/
+build/
+dist/
+*.egg-info/
+.DS_Store
+.idea/
+.vscode/
+*.log
+*-review.zip
+
+# Local tournament records are runtime data, not source files.
+data/*.db
+data/*.db-*
+data/*.sqlite*
+data/backups/
+!data/.gitkeep
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# SQLite databases anywhere in the project
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
